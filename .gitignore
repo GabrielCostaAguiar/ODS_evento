@@ -1,0 +1,15 @@
+# Dados sensíveis dos participantes
+dados/
+!dados/.gitkeep
+
+# Relatórios gerados
+relatorio_inscritos.txt
+relatorio_inscritos.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
